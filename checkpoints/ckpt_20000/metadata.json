@@ -1,0 +1,72 @@
+{
+ "format_version": 1,
+ "global_step": 10000,
+ "model_protocol": {
+  "model_architecture": "native",
+  "explicit_geometry": {
+   "schema": 1,
+   "modalities": "edge",
+   "current_condition": "explicit_clean_geometry_frame0",
+   "rgb_feature_root": null,
+   "token_score_root": null,
+   "ldc_source": "/projects/_ssd/LucySSD/embodiedAI/edgeWAM/tmp/ldc_teed_libero_20261107/third_party/LDC/modelB4.py",
+   "ldc_weight": "/projects/_ssd/LucySSD/embodiedAI/edgeWAM/tmp/ldc_teed_libero_20261107/third_party/LDC/checkpoints/BIPED/16/16_model.pth",
+   "ldc_source_sha256": "c101ef3cd94b534a0c508804019de9de952f06affc065ac9c59a059a716d4dd8",
+   "ldc_weight_sha256": "d236d6bf243159c6e1ae9d18d28e06bb7d2575ccb14a30180b84a3ff8452244b",
+   "rgb_context": false,
+   "edge_quantization": "uint8",
+   "memory": {
+    "first_prob": 0.25,
+    "min_age": 8,
+    "recall": {
+     "weight": 0.1,
+     "dim": 256,
+     "temperature": 0.07
+    },
+    "carry": {
+     "weight": 0.1
+    },
+    "edge": false,
+    "read": {
+     "layer": 4
+    }
+   }
+  },
+  "current_rgb_conditioning": "cross_attention",
+  "action_dim": 7,
+  "proprio_dim": 7,
+  "max_main_slots": 2,
+  "max_wrist_slots": 1,
+  "camera_rope_slot_stride": 32,
+  "action_horizon": 16,
+  "future_rgb_horizon": 16,
+  "temporal_downsample_factor": 4,
+  "visual_encoder_type": "dinov3",
+  "dino_architecture": "vitb16",
+  "dino_pretraining": "lvd1689m",
+  "dino_model_id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+  "dino_revision": "5931719e67bbdb9737e363e781fb0c67687896bc",
+  "dino_resolved_revision": "5931719e67bbdb9737e363e781fb0c67687896bc",
+  "dino_feature_type": "patch_tokens",
+  "dino_feature_layers": "final",
+  "dino_feature_normalization": "final_layernorm",
+  "dino_compute_dtype": "float32",
+  "dino_boundary_dtype": "bfloat16",
+  "dino_l2_normalize": false,
+  "dino_include_cls": false,
+  "dino_include_registers": false,
+  "dino_input_size": 224,
+  "dino_encode_all_frames": true,
+  "dino_frozen": true,
+  "dino_cache_dtype": "bfloat16",
+  "latent_dim": 64,
+  "latent_grid_shape": null,
+  "latent_bottleneck_type": "none",
+  "latent_encoder_use_kl": null,
+  "stage1_objective": "inverse_dynamics",
+  "reconstruction_decoder_enabled": false,
+  "reconstruction_target_type": null,
+  "reconstruction_hidden_dim": null,
+  "reconstruction_out_channels": null
+ }
+}
